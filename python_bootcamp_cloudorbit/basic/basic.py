@@ -14,4 +14,8 @@ def add(num1, num2):
     Returns:
         (int, float): returns the addition of numeric values
     """
-    pass
+    return num1 + num2
+
+
+if __name__ == "__main__":
+    print(add(3, 5))
