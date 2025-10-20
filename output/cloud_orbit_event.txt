@@ -1,0 +1,2 @@
+Event name Ai_intern_event
+Please call to 12345678 to register for the events
